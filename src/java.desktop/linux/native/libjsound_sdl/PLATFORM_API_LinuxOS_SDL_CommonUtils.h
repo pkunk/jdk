@@ -1,0 +1,10 @@
+/*
+* SDL-based implementation of libjsound for Linux (MIDI).
+ */
+
+#include "Utilities.h"
+
+#ifndef PLATFORM_API_LINUXOS_SDL_COMMONUTILS_H_INCLUDED
+#define PLATFORM_API_LINUXOS_SDL_COMMONUTILS_H_INCLUDED
+
+#endif // PLATFORM_API_LINUXOS_SDL_COMMONUTILS_H_INCLUDED
